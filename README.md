@@ -2,6 +2,31 @@
 <a name ="coding-puzzle"></a>
 My answers to LeetCode, HackerRank, Codewars etc.
 
+# Project Structure
+```bash
+coding-puzzle/
+│── Codewars/
+│   ├── java/
+│   ├── typescript/
+│── Hackerrank/
+│   ├── java/
+│   ├── typescript/
+│   ├── sql/
+│── LeetCode/
+│   ├── java/
+│   │   ├──src/main/java/org/example/
+│   │   │   ├─ TwoSum.java
+│   │   │   └─ Other problems...
+│   │   └──src/test/java/org/example/  
+│   │   │   ├─ TwoSumTest.java
+│   │   │   └─ Other problems...
+│   ├── typescript/
+│── RandomWebSites/
+│── README.md
+```
+
+<details>
+<summary>Leetcode Problems</summary>
 
 ### Leetcode Problems
 | No.  | Questions                                                     |  Language   |
@@ -38,6 +63,11 @@ My answers to LeetCode, HackerRank, Codewars etc.
 | 2535 | Difference Between Element Sum and Digit Sum of an Array      | [JavaScript](https://github.com/martincorona007/coding-puzzle/blob/main/LeetCode/Diference_Between_Element_Sum_and_Digit_Sum_of_an_Array.js)        |
 | 2536 | Increment Submatrices by One                                  | [JavaScript](https://github.com/martincorona007/coding-puzzle/blob/main/LeetCode/Increment_Submatrices_by_One.js)        |
 
+</details>
+
+<details>
+<summary>HackerRank Problems</summary>
+
 ### HackerRank Problems
 <table>
   <tr>
@@ -60,13 +90,15 @@ My answers to LeetCode, HackerRank, Codewars etc.
     <td>Java String Reverse</td>
     <td align="center"><a href="https://github.com/martincorona007/coding-puzzle/blob/main/HackerRank/Java_String_Reverse.java">Java</a></td>
   </tr>
-    
-  
+
+
 </table>
+</details>
 
 
 
-
+<details>
+<summary>Codewars Problems</summary>
 
 ### Codewars Problems
 <table>
@@ -123,9 +155,70 @@ My answers to LeetCode, HackerRank, Codewars etc.
     <td align="center"><a href="https://github.com/martincorona007/coding-puzzle/blob/main/Codewars/Sum_Arrays.java">Java</a></td>
 
   </tr>
-  
-</table>
 
+</table>
+</details>
+
+# Getting Started
+
+---
+## Prerequisites
+- Java
+- Gradle
+
+##  Run via Terminal (Gradle)
+> **Make sure you are in the project root directory** (where `build.gradle` is located) before running any Gradle commands.
+
+### 🧪 Run all tests
+
+```bash
+./gradlew test --tests "org.example.IntegertoEnglishWordsTest.*"
+```
+
+###  Run a specific test class
+
+```bash
+./gradlew test --tests "org.example.IntegertoEnglishWordsTest"
+```
+
+### 🔬 Run a single test method
+
+```bash
+./gradlew test --tests "org.example.IntegertoEnglishWordsTest.test1"
+```
+
+---
+
+##  Run using IntelliJ IDEA
+
+### Run Tests
+
+1. Open `JavaLeetCide` folder
+2. Click the 🟢 green play button:
+
+    * Next to class → runs all tests
+    * Next to method → runs a single test
+
+---
+
+##  Run using VS Code
+
+### Setup
+
+Install:
+
+* Extension Pack for Java
+
+
+### Run Tests
+
+1. Open `JavaLeetCode` folder
+2. Click:
+
+    * **Run Test** (above class)
+    * Or **Run** next to each test method
+
+---
 
 
 
