@@ -5,24 +5,53 @@ My answers to LeetCode, HackerRank, Codewars etc.
 # Project Structure
 ```bash
 coding-puzzle/
-│── Codewars/
-│   ├── java/
-│   ├── typescript/
-│── Hackerrank/
-│   ├── java/
-│   ├── typescript/
-│   ├── sql/
-│── LeetCode/
-│   ├── java/
-│   │   ├──src/main/java/org/example/
-│   │   │   ├─ TwoSum.java
-│   │   │   └─ Other problems...
-│   │   └──src/test/java/org/example/  
-│   │   │   ├─ TwoSumTest.java
-│   │   │   └─ Other problems...
-│   ├── typescript/
-│── RandomWebSites/
-│── README.md
+├── Java-training/
+│   └── src/
+│       ├── main/java/
+│       │   ├── org/codewars/
+│       │   │   ├── CloseCompare.java
+│       │   │   └── ...
+│       │   └── org/leetcode/
+│       │       ├── TwoSum.java
+│       │       └── ...
+│       └── test/java/
+│           ├── org/codewars/
+│           │   ├── CloseCompareTest.java
+│           │   └── ...
+│           └── org/leetcode/
+│               ├── TwoSumTest.java
+│               └── ...
+├── javascript-training/
+│   ├── src/
+│   │   ├── codewars/
+│   │   │   ├── multiply.js
+│   │   │   └── ...
+│   │   └── leetcode/
+│   │       ├── validPalindrome.js
+│   │       └── ...
+│   └── test/
+│       ├── codewars/
+│       │   ├── multiplyTest.js
+│       │   └── ...
+│       └── leetcode/
+│           ├── validPalindromeTest.js
+│           └── ...
+├── typescript-training/
+│   ├── src/
+│   │   ├── codewars/
+│   │   │   ├── rockPaperScissors.ts
+│   │   │   └── ...
+│   │   └── leetcode/
+│   │       ├── twoSum.ts
+│   │       └── ...
+│   └── test/
+│       ├── codewars/
+│       │   ├── rockPaperScissorsTest.ts
+│       │   └── ...
+│       └── leetcode/
+│           ├── twoSumTest.ts
+│           └── ...
+└── RandomWebSites/
 ```
 
 <details>
@@ -163,37 +192,72 @@ coding-puzzle/
 
 ---
 ## Prerequisites
-- Java
-- Gradle
+**JavaScript / TypeScript**
+- [Node.js](https://nodejs.org/) v18 or higher
+- npm v9 or higher (bundled with Node.js)
 
-##  Run via Terminal (Gradle)
-> **Make sure you are in the project root directory** (where `build.gradle` is located) before running any Gradle commands.
+**Java**
+- [JDK](https://adoptium.net/) 17 or higher
+- Gradle 8.14 or higher
 
-### 🧪 Run all tests
+## Testing Stack
+
+**JavaScript / TypeScript**
+- **[Mocha](https://mochajs.org/)** — test runner (`describe` / `it`)
+- **[Chai](https://www.chaijs.com/)** — assertion library (`assert`)
+- **[ts-node](https://typestrong.org/ts-node/)** — runs TypeScript test/source files directly without a separate build step *(TypeScript repo only)*
+  
+**Java**
+- **[JUnit 5](https://junit.org/junit5/)** — test framework (`@Test`, `assertEquals`)
+- **[Gradle](https://gradle.org/)** — build tool and test runner (`./gradlew test`)
+
+## Installation
+
+**JavaScript / TypeScript**
+```bash
+npm install
+```
+
+**Java** — dependencies are resolved automatically the first time you run `./gradlew build` or `./gradlew test`; no separate install step needed.
+
+# Running Tests
+
+## **JavaScript / TypeScript**
+```bash
+npm test
+```
+This runs all test files matching `test/**/*Test.ts` (or `.js`, depending on the repo) via Mocha.
+
+## **Java**
+###  Run all classes
+```bash
+./gradlew test
+```
+This runs all classes ending in `Test` under `src/test/java` via Gradle's built-in JUnit Platform support.
+
+
+#####  Run all tests
 
 ```bash
-./gradlew test --tests "org.example.IntegertoEnglishWordsTest.*"
+./gradlew test --tests "org.leetcode.ValidAnagramTest.*"
 ```
 
 ###  Run a specific test class
 
 ```bash
-./gradlew test --tests "org.example.IntegertoEnglishWordsTest"
+./gradlew test --tests "org.leetcode.ValidAnagramTest"
 ```
 
-### 🔬 Run a single test method
+### Run a single test method
 
 ```bash
-./gradlew test --tests "org.example.IntegertoEnglishWordsTest.test1"
+./gradlew test --tests "org.leetcode.ValidAnagramTest.testCase2"
 ```
 
----
 
-##  Run using IntelliJ IDEA
+### Run Tests using IntelliJ IDEA
 
-### Run Tests
-
-1. Open `JavaLeetCide` folder
+1. Open `JavaLeetCode` and test folder
 2. Click the 🟢 green play button:
 
     * Next to class → runs all tests
@@ -201,24 +265,7 @@ coding-puzzle/
 
 ---
 
-##  Run using VS Code
 
-### Setup
-
-Install:
-
-* Extension Pack for Java
-
-
-### Run Tests
-
-1. Open `JavaLeetCode` folder
-2. Click:
-
-    * **Run Test** (above class)
-    * Or **Run** next to each test method
-
----
 
 
 
